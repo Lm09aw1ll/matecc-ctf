@@ -1,0 +1,25 @@
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*cookie*
+*token*
+*credential*
+
+# Captures et preuves potentiellement sensibles
+captures/
+evidence/
+*.har
+*.pcap
+*.log
+*.session
+
+# Fichiers locaux d’éditeur/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
